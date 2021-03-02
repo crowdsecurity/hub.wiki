@@ -1,5 +1,5 @@
 
-# Howto creation of a new configuration test
+# Creation of a new configuration test
 
 In the root of hub repository there's a `tests.sh` provided as a tool to help write some tests.
 ```
