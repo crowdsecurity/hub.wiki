@@ -1,5 +1,5 @@
 
-# Creation of a new configuration test
+# Environment setup to run tests locally
 
 In the root of hub repository there's a `tests.sh` provided as a tool to help write some tests.
 ```
